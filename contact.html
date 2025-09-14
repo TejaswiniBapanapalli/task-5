@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — My Blog</title>
+  <meta name="description" content="Contact form to get in touch." />
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">My Blog</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="contact-section">
+      <h1>Contact</h1>
+      <p>Use the form to reach out. (This demo stores contact entries in localStorage.)</p>
+
+      <form id="contact-form" class="contact-form">
+        <label>
+          Name
+          <input type="text" id="name" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" required>
+        </label>
+
+        <label>
+          Message
+          <textarea id="message" rows="6" required></textarea>
+        </label>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div id="contact-response" class="form-response" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year4"></span> My Blog</p>
+    </div>
+  </footer>
+
+  <script src="script.min.js"></script>
+</body>
+</html>
+

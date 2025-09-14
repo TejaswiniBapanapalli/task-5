@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Blog — Home</title>
+  <meta name="description" content="Personal blog — articles about web development, tutorials and more." />
+  <link rel="stylesheet" href="style.min.css">
+  <link rel="icon" href="https://img.icons8.com/ios-filled/50/000000/blogger.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">My Blog</a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="hero">
+      <h1>Welcome to My Blog</h1>
+      <p>Articles about web development, tips, and tutorials. New posts every week.</p>
+    </section>
+
+    <section id="posts-list" class="posts-grid" aria-live="polite">
+      <!-- Posts inserted by script.js -->
+    </section>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h3>About</h3>
+        <p>Short bio: A student developer learning full-stack web development.</p>
+      </div>
+
+      <div class="widget">
+        <h3>Categories</h3>
+        <ul class="tags">
+          <li>Web Dev</li>
+          <li>JavaScript</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> My Blog • Built with HTML, CSS & JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

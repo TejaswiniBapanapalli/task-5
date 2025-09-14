@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Blog — Post</title>
+  <meta name="description" content="Read full blog post." />
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">My Blog</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main single-post">
+    <article id="post-content">
+      <!-- JS will render the post here -->
+    </article>
+
+    <section class="comments">
+      <h3>Comments</h3>
+      <form id="comment-form">
+        <input type="text" id="commenter" placeholder="Your name" required>
+        <textarea id="comment-text" rows="4" placeholder="Write a comment..." required></textarea>
+        <button type="submit">Post Comment</button>
+      </form>
+
+      <div id="comments-list">
+        <!-- Comments loaded from localStorage -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year2"></span> My Blog</p>
+    </div>
+  </footer>
+
+  <script src="script.min.js"></script>
+</body>
+</html>
+
